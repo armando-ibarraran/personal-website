@@ -161,5 +161,14 @@
     "subtitle": "Sponsored and supervised by Citadel Securities, with two traders and two recruiters in the room. 16 finalists selected from about 50 ITAM student applicants; single-elimination, timed probability problems on the board, judged by statistics faculty.",
     "href": "/projects#probability-tournament-2026",
     "image": { "src": "images/probability-champion-group.jpg", "alt": "Finalists, judges and the Citadel Securities team with the champion screen" }
+  },
+  {
+    "id": "tl-ajolote",
+    "year": "2026",
+    "dateLabel": "Nov 2026",
+    "title": "Finalist, Kavak x OpenAI x Primero AI hackathon",
+    "subtitle": "With the QuantLab ITAM team, one of 7 finalists to present on stage. Ajolote, a pricing agent that rewrites itself, cut its error from 17% to 4% on cars it never saw.",
+    "href": "/projects#ajolote-2026",
+    "image": { "src": "images/rsi-hackathon-poster-wide.jpg", "alt": "Kavak x OpenAI RSI Hackathon poster" }
   }
 ]

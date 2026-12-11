@@ -1,5 +1,29 @@
 [
   {
+    "id": "ajolote-2026",
+    "title": "Ajolote: a pricing agent that writes its own successor",
+    "year": 2026,
+    "month": 11,
+    "dateLabel": "Nov 2026",
+    "tier": "featured",
+    "context": "Finalist, Kavak x OpenAI x Primero AI RSI Hackathon, Mexico City. QuantLab ITAM team; one of 7 teams chosen after table judging to present to the full auditorium.",
+    "pitch": "A used-car pricing agent that studies its own mistakes, writes each lesson down, and has Codex build the next version, which only ships if it beats the current one on cars it never saw.",
+    "bullets": [
+      "Each loop: the agent prices cars, the system measures where it fails, the lesson is saved, and Codex writes a new version. A gate admits it only if it improves on 40 unseen cars with confidence of at least 0.8, a threshold fixed in advance; a red-team candidate at 0.51 was rejected.",
+      "On 120 held-out cars, average error fell from 16.98% (v0, from memory) to 4.07% (v3), and cars priced within 5% rose from 25 to 83. Hand-built GBM and linear baselines scored 4.9% and 5.8%; the noise floor was 3.3%.",
+      "The lessons are readable rules. The system recovered a -17.6% discount for salvage-title cars against a hidden rule of -18%; with that lesson switched off, 9 of 9 salvage cars were overpriced, and with it on, 1 of 9.",
+      "Evaluated on a synthetic test market whose pricing rules the agent never sees."
+    ],
+    "tags": ["agents", "recursive self-improvement", "pricing", "evaluation", "hackathon"],
+    "links": { "event": "https://luma.com/6ejxfvva" },
+    "media": [
+      { "type": "image", "src": "images/rsi-hackathon-poster.jpg", "alt": "Official poster: Kavak x OpenAI RSI Hackathon, agent systems that learn and build new systems, 9 November" },
+      { "type": "image", "src": "images/ajolote-results.jpg", "alt": "Results slide: cars priced within 5% rise from 25 to 83 of 120 across versions v0 to v3" },
+      { "type": "image", "src": "images/ajolote-loop.jpg", "alt": "Diagram of the loop: price, measure errors, save the lesson, Codex writes a new version, gate decides" },
+      { "type": "image", "src": "images/ajolote-tracker.jpg", "alt": "One salvaged Chevrolet Tracker priced by each version; v2 and v3 land within 5% of the real price" }
+    ]
+  },
+  {
     "id": "probability-tournament-2026",
     "title": "1st place, QuantLab ITAM Probability Tournament",
     "year": 2026,
