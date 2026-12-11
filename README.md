@@ -15,7 +15,7 @@ npm run deploy    # build + push dist/ to the gh-pages branch
 ## Content lives in JSON
 
 - `public/data/timeline.json`: entries shown on the Home timeline, in display order. `href` may be an internal route (`/projects#id`) or an external URL. `image` is `{ src, alt }` or `null`.
-- `public/data/projects.json`: `tier` is `featured` (full card) or `earlier` (compact row). Sorted by `year` then `month`, newest first. `links` keys: `repo`, `report`, `article`, `site`. `media` items are `{ type: "image" | "video", src, alt, poster? }`.
+- `public/data/projects.json`: `tier` is `featured` (full card) or `earlier` (compact row). Sorted by `year` then `month`, newest first. `links` keys: `repo`, `report`, `article`, `site`, `event`. `media` items are `{ type: "image" | "video", src, alt, poster? }`.
 - `public/data/aboutData.json`: sections with `images` (`{ src, alt }`), optional `items` (text list shown when there are no images) and optional `fit: "natural"` to avoid cropping.
 
 All `src` paths are relative to `public/` with no leading slash; `src/lib/paths.js` prefixes the base path.

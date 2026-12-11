@@ -1,4 +1,4 @@
-const LINK_LABELS = { repo: 'Code', report: 'Report', article: 'Article', site: 'Site' };
+const LINK_LABELS = { repo: 'Code', report: 'Report', article: 'Article', site: 'Site', event: 'Event' };
 
 // { repo: url, report: url, ... } -> [{ label, href }], skipping empty values
 export function linksFromObject(links) {
