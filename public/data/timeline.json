@@ -167,7 +167,7 @@
     "year": "2026",
     "dateLabel": "Nov 2026",
     "title": "Finalist, Kavak x OpenAI x Primero AI hackathon",
-    "subtitle": "With the QuantLab ITAM team, one of 7 finalists to present on stage. Ajolote, a pricing agent that rewrites itself, cut its error from 17% to 4% on cars it never saw.",
+    "subtitle": "With the QuantLab ITAM team, one of 7 finalists to present on stage. Ajolote: a small agent prices used cars and a stronger one rewrites it; error fell from 17% to 4% on cars neither had seen.",
     "href": "/projects#ajolote-2026",
     "image": { "src": "images/rsi-hackathon-poster-wide.jpg", "alt": "Kavak x OpenAI RSI Hackathon poster" }
   }
